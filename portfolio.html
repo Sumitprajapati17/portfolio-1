@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BCA Graduate Portfolio</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f4f4f4;
+  
+      background-size:contain;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      
+      color: #222;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #00bcd4;
+      font-weight: bold;
+      height: 30px;
+    }
+
+    nav {
+      background: #222;;   
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00bcd4;
+    }
+
+    section {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 1s ease-out;
+    }
+
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: #222;
+      font-size: 2rem;
+    }
+
+    .skills, .projects, .contact {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      background: #00bcd4;
+      color: #fff;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: #0097a7;
+    }
+  </style>
+</head>
+<body>
+<!-- Navigation -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <!-- Header -->
+  <header>
+    <!-- <img src="photo1.jpg" alt=""> -->
+    <h1>Sumit Prajapati</h1>
+    <img src="photo2.jpg" alt="My Photo" style="width:350px; height:450px; border-radius:50%; border:3px solid #fff;">
+  
+    <p id="typing"></p>
+  </header>
+
+  
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p style="text-align: center;">
+      BCA graduate with a solid background in web development, programming, and database 
+management. Completed a web development internship, applying technical knowledge to 
+real-world projects. Skilled in C, C++, Java, Python, and JavaScript, with strong 
+problem-solving and teamwork abilities. Eager to contribute to innovative IT projects while 
+continuously learning and growing in the field.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">WEB DEVELOPMENT (HTML,CSS,JAVASCRIPT)</div>
+   <div class="card">C / C++ /Java</div>
+
+      <div class="card">Python</div>
+      <div class="card">DBMs</div>
+      <div class="card">PHP (basic)</div>
+      <div class="card">DATA SCIENCE</div>
+      <div class="card">CREATIVITY</div>
+      <div class="card">TEAM WORK</div>
+      <div class="card">COMMUNICATION SKILLS</div>
+
+
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Transport Management System</h3>
+        <p>PHP + MySQL based system for managing books, users, and admin controls.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+      <div class="card">
+        <h3>Tie-tac-toe(Web)</h3>
+        <p>HTML, CSS, JS based simple game.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+      <div class="card">
+        <h3>Home Advisory Website</h3>
+        <p>Used HTML and CSS only.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+        <div class="card">
+        <h3>Hotel mangement</h3>
+        <p>Make the frontend website by Using Python language.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+       <div class="card">
+        <h3>Landing page</h3>
+        <p>HTML and CSS.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <p style="text-align: center;">
+      Guru Gobind Singh Indraprastha University       
+      <i>Bachelor of Computer Applications (BCA)</i> <br>
+      Shri Guru Tegh Bahadur Institute of Management and Information Technology <br> (2022-2025)
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact">
+      <div class="card">
+        <h3>Email</h3>
+        <p>sumitprajapati1701@gmail.com</p>
+      </div>
+      <div class="card">
+        <h3>Phone</h3>
+        <p>+91 9999088541</p>
+      </div>
+      <div class="card">
+        <h3>GitHub</h3>
+        <p><a href="https://github.com/Sumitprajapati17" target="_blank">github.com/sumitprajapati</a></p>
+      </div>
+      <div class="card">
+        <h3>LinkedIn</h3>
+        <p><a href="https://www.linkedin.com/in/sumit-prajapati-754bb630a/" target="_blank">linkedin.com/sumit</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p><i>Sumit  Portfolio</i></p>
+  </footer>
+
+  <!-- Typing Effect + Scroll Animations -->
+  <script>
+    // Typing Effect
+    const text = ["BCA Graduate", "Web Developer", "Programmer", "Tech Enthusiast"];
+    let i = 0, j = 0, currentText = "", isDeleting = false;
+    function type() {
+      currentText = text[i];
+      document.getElementById("typing").textContent =
+        currentText.substring(0, j);
+      if (!isDeleting && j < currentText.length) {
+        j++;
+        setTimeout(type, 100);
+      } else if (isDeleting && j > 0) {
+        j--;
+        setTimeout(type, 50);
+      } else {
+        isDeleting = !isDeleting;
+        if (!isDeleting) i = (i + 1) % text.length;
+        setTimeout(type, 800);
+      }
+    }
+    type();
+
+    // Fade-in Animation on Scroll
+    const sections = document.querySelectorAll("section");
+    window.addEventListener("scroll", () => {
+      const triggerBottom = window.innerHeight * 0.8;
+      sections.forEach(sec => {
+        const rect = sec.getBoundingClientRect().top;
+        if (rect < triggerBottom) {
+          sec.classList.add("show");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
